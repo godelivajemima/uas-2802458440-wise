@@ -1,0 +1,4 @@
+SIZE,PHASE_OF_FLIGHT,total_strikes,actual_damaging_strikes,mean_predicted_probability,expected_damaging_strikes,priority_rank,predicted_damage_rate_pct,priority_status
+Large,Approach,455,183,0.4151297863158518,188.88405277371257,1,41.51297863158518,Priority Mitigation
+Small,Approach,5441,140,0.029398140281902338,159.95528127383062,2,2.939814028190234,Priority Mitigation
+Medium,Approach,968,171,0.1557089094982146,150.72622439427172,3,15.57089094982146,Priority Mitigation
