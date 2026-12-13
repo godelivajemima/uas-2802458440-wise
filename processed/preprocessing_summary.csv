@@ -1,0 +1,9 @@
+Metric,Before Preprocessing,After Preprocessing
+Total records,362937,307438
+Total variables,102,16
+Unique incident IDs,362929,307438
+Missing incident IDs,0,0
+Rows with repeated IDs,16,0
+Exact duplicate rows,0,0
+Missing target values,0,0
+Missing categorical predictor values,450122,0

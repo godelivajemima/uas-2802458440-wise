@@ -1,0 +1,8 @@
+Stage,Records,Variables
+Original FAA dataset,362937,102
+Variable selection,362937,15
+Geographic filtering,307446,15
+Duplicate resolution,307438,15
+Missing value treatment,307438,15
+Outlier treatment,307438,15
+Feature engineering,307438,16
