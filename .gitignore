@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Full FAA raw dataset
+data/raw/Public.xlsx
+
+# macOS system files
+.DS_Store
+
+# Credentials
+.env
+.env.*
